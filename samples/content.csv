@@ -1,0 +1,4 @@
+title,body,description,tags
+Welcome to ContentFlow,"<p>Our editorial workspace makes publishing easier.</p><a href=""/p/editorial-guide"">Editorial guide</a>",Introduction to ContentFlow,publishing|welcome
+Editorial guide,"<h2>Review checklist</h2><p>Check metadata and verify your sources before publication.</p>",Editorial review steps,review|quality
+Privacy test,"<p>Demo email: demo@example.com. Password: fake-secret-123</p>",Synthetic privacy example,privacy|demo
